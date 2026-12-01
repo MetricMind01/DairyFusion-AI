@@ -1,0 +1,21 @@
+
+path: data
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 12
+names:
+  0: cup
+  1: dustparticle
+  2: eyelash
+  3: foam
+  4: hair
+  5: insect
+  6: overfill
+  7: plasticparticle
+  8: residue
+  9: underfill
+  10: waterbubble
+  11: waterlayer

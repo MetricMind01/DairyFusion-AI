@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cup",
+    "name": "cup",
+    "category": "reference_object",
+    "description": "The yoghurt cup or container itself. This class identifies the package region and is not, by itself, a defect category.",
+    "visual_cues": "A visible yoghurt cup body or package boundary, depending on the training annotations.",
+    "inspection_guidance": "Use this as the package reference. Assess any separately predicted defect class under the facility's inspection procedure."
+  },
+  {
+    "id": "dustparticle",
+    "name": "dustparticle",
+    "category": "foreign_material",
+    "description": "A small particle visually resembling dust on or within the visible yoghurt-cup area.",
+    "visual_cues": "A small, often irregular speck or particulate mark. Image resolution and lighting can make tiny particles difficult to distinguish from image noise or surface marks.",
+    "inspection_guidance": "Verify the location and appearance under controlled lighting and follow the site's foreign-material escalation and sampling procedure."
+  },
+  {
+    "id": "eyelash",
+    "name": "eyelash",
+    "category": "foreign_material",
+    "description": "A thin curved filament visually resembling an eyelash in or on the visible cup/product area.",
+    "visual_cues": "A narrow, curved strand with a fine profile; it may be confused with hair, fibres, or printed marks.",
+    "inspection_guidance": "Confirm visually before classifying. Follow the site's foreign-material handling and investigation procedure."
+  },
+  {
+    "id": "foam",
+    "name": "foam",
+    "category": "product_appearance",
+    "description": "Visible foam or clustered bubbles on the yoghurt surface or within the annotated cup region.",
+    "visual_cues": "A collection of small bubbles or a foamy surface texture. The model does not determine whether the amount is within process specification.",
+    "inspection_guidance": "Compare with the product's approved appearance and filling specifications; do not infer process cause from the image alone."
+  },
+  {
+    "id": "hair",
+    "name": "hair",
+    "category": "foreign_material",
+    "description": "A strand visually resembling human or animal hair in or on the visible cup/product area.",
+    "visual_cues": "A thin elongated strand, typically curved or tapered. It can overlap with fibres or other filament-like objects.",
+    "inspection_guidance": "Have a trained inspector verify the finding and follow the plant's foreign-material response procedure."
+  },
+  {
+    "id": "insect",
+    "name": "insect",
+    "category": "foreign_material",
+    "description": "An object visually resembling an insect or insect fragment in or on the visible cup/product area.",
+    "visual_cues": "A small structured object that may show a body-like shape or appendages, depending on image clarity.",
+    "inspection_guidance": "Verify the visual evidence and escalate through the site's foreign-material and pest-control quality procedures."
+  },
+  {
+    "id": "overfill",
+    "name": "overfill",
+    "category": "fill_level",
+    "description": "A predicted fill condition where the yoghurt appears above the expected fill target or available headspace.",
+    "visual_cues": "Product level close to or beyond the expected upper fill boundary. The correct limit depends on the product and package specification.",
+    "inspection_guidance": "Compare measured fill level with the validated fill-weight/volume and headspace limits; the model prediction alone is not a measurement."
+  },
+  {
+    "id": "plasticparticle",
+    "name": "plasticparticle",
+    "category": "foreign_material",
+    "description": "A small object visually resembling a plastic fragment or particle in or on the visible cup/product area.",
+    "visual_cues": "A distinct fragment or speck that may have a sharp, angular, translucent, or coloured appearance; appearance varies with lighting and material.",
+    "inspection_guidance": "Confirm the object and follow the site's foreign-material containment, traceability, and investigation process."
+  },
+  {
+    "id": "residue",
+    "name": "residue",
+    "category": "product_appearance",
+    "description": "A visible deposit, smear, or remaining material on a cup surface or in the annotated product region that differs from the expected clean appearance.",
+    "visual_cues": "A localised mark, film, smear, or deposit. An image cannot identify its chemical composition or origin.",
+    "inspection_guidance": "Verify against approved visual standards and cleaning/filling controls. Do not infer the residue's composition from the prediction."
+  },
+  {
+    "id": "underfill",
+    "name": "underfill",
+    "category": "fill_level",
+    "description": "A predicted fill condition where the visible yoghurt level appears below the expected target.",
+    "visual_cues": "A product level lower than the expected fill reference. Perspective and cup geometry can affect visual estimates.",
+    "inspection_guidance": "Check with the plant's calibrated fill-weight or volume control. A photo-based prediction is not a substitute for measurement."
+  },
+  {
+    "id": "waterbubble",
+    "name": "waterbubble",
+    "category": "liquid_condition",
+    "description": "A visible bubble-like feature associated with a watery or liquid-looking region in the annotated yoghurt area.",
+    "visual_cues": "A rounded transparent-looking bubble or local liquid pocket, depending on the sample and lighting.",
+    "inspection_guidance": "Confirm with the approved product-appearance criteria; the model cannot establish composition, microbial status, or cause."
+  },
+  {
+    "id": "waterlayer",
+    "name": "waterlayer",
+    "category": "liquid_condition",
+    "description": "A visible layer or separation-like boundary where a watery-looking liquid appears distinct from the yoghurt mass.",
+    "visual_cues": "A horizontal or localised liquid-looking layer, boundary, or pooling region. Image appearance alone cannot determine composition or process cause.",
+    "inspection_guidance": "Compare with the product's approved appearance and stability specifications and escalate for appropriate quality assessment."
+  }
+]

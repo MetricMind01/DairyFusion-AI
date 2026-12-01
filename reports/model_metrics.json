@@ -1,0 +1,106 @@
+{
+  "model": "best.pt",
+  "split": "test",
+  "precision": 0.9548035204171684,
+  "recall": 1.0,
+  "f1": 0.9768792724635638,
+  "map50": 1.0,
+  "map50_95": 0.8552805280528052,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "cup",
+      "precision": 0.9917775586188883,
+      "recall": 1.0,
+      "f1": 0.9958718073986066,
+      "map50": 1.0,
+      "map50_95": 1.0
+    },
+    {
+      "class_id": 1,
+      "class_name": "dustparticle",
+      "precision": 0.9904557361999374,
+      "recall": 1.0,
+      "f1": 0.9952049856590713,
+      "map50": 1.0,
+      "map50_95": 0.7886138613861385
+    },
+    {
+      "class_id": 2,
+      "class_name": "eyelash",
+      "precision": 0.9642886173455917,
+      "recall": 1.0,
+      "f1": 0.9818196866086479,
+      "map50": 1.0,
+      "map50_95": 0.8
+    },
+    {
+      "class_id": 3,
+      "class_name": "foam",
+      "precision": 0.9418873466206469,
+      "recall": 1.0,
+      "f1": 0.9700741376782319,
+      "map50": 1.0,
+      "map50_95": 0.8252475247524753
+    },
+    {
+      "class_id": 4,
+      "class_name": "hair",
+      "precision": 0.9241438485860575,
+      "recall": 1.0,
+      "f1": 0.9605766733762214,
+      "map50": 1.0,
+      "map50_95": 0.8707920792079207
+    },
+    {
+      "class_id": 5,
+      "class_name": "insect",
+      "precision": 0.9818173061307148,
+      "recall": 1.0,
+      "f1": 0.9908252421587815,
+      "map50": 1.0,
+      "map50_95": 0.7112211221122112
+    },
+    {
+      "class_id": 6,
+      "class_name": "overfill",
+      "precision": 0.8734712905419446,
+      "recall": 1.0,
+      "f1": 0.9324629578810071,
+      "map50": 1.0,
+      "map50_95": 0.9
+    },
+    {
+      "class_id": 7,
+      "class_name": "plasticparticle",
+      "precision": 0.9882125051096702,
+      "recall": 1.0,
+      "f1": 0.994071310355389,
+      "map50": 1.0,
+      "map50_95": 0.8252475247524753
+    },
+    {
+      "class_id": 10,
+      "class_name": "waterbubble",
+      "precision": 0.9371297470502059,
+      "recall": 1.0,
+      "f1": 0.9675446350222381,
+      "map50": 1.0,
+      "map50_95": 0.9252475247524753
+    },
+    {
+      "class_id": 11,
+      "class_name": "waterlayer",
+      "precision": 0.9548512479680275,
+      "recall": 1.0,
+      "f1": 0.9769042518816188,
+      "map50": 1.0,
+      "map50_95": 0.9064356435643564
+    }
+  ],
+  "classes_without_instances": [
+    "residue",
+    "underfill"
+  ],
+  "confusion_matrix": "reports/confusion_matrix.png"
+}

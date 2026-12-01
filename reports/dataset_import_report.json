@@ -1,0 +1,65 @@
+{
+  "train": {
+    "images": 393,
+    "objects": 864,
+    "polygons_converted": 446,
+    "boxes_kept": 418,
+    "invalid_rows": 0,
+    "class_counts": {
+      "cup": 393,
+      "dustparticle": 50,
+      "eyelash": 30,
+      "foam": 49,
+      "hair": 39,
+      "insect": 52,
+      "overfill": 10,
+      "plasticparticle": 76,
+      "residue": 64,
+      "underfill": 16,
+      "waterbubble": 58,
+      "waterlayer": 27
+    }
+  },
+  "val": {
+    "images": 69,
+    "objects": 155,
+    "polygons_converted": 88,
+    "boxes_kept": 67,
+    "invalid_rows": 0,
+    "class_counts": {
+      "cup": 69,
+      "dustparticle": 4,
+      "eyelash": 4,
+      "foam": 16,
+      "hair": 5,
+      "insect": 12,
+      "overfill": 9,
+      "plasticparticle": 8,
+      "residue": 16,
+      "underfill": 5,
+      "waterbubble": 2,
+      "waterlayer": 5
+    }
+  },
+  "test": {
+    "images": 27,
+    "objects": 54,
+    "polygons_converted": 32,
+    "boxes_kept": 22,
+    "invalid_rows": 0,
+    "class_counts": {
+      "cup": 27,
+      "dustparticle": 4,
+      "eyelash": 2,
+      "foam": 2,
+      "hair": 5,
+      "insect": 3,
+      "overfill": 1,
+      "plasticparticle": 4,
+      "residue": 0,
+      "underfill": 0,
+      "waterbubble": 2,
+      "waterlayer": 4
+    }
+  }
+}

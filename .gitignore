@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Model weights (keep trained weights/best.pt tracked)
+*.pt
+*.onnx
+!weights/best.pt
+
+# Training runs and caches
+runs/
+*.cache
+
+# Local databases and vector stores
+artifacts/
+*.sqlite3
+
+# Local duplicate/backup files
+project_review/
+README_UPDATE.md
+
+# Temporary files
+*.log
+*.tmp

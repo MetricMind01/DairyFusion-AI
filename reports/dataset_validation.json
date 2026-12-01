@@ -1,0 +1,98 @@
+{
+  "yaml": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/dataset.yaml",
+  "classes": [
+    "cup",
+    "dustparticle",
+    "eyelash",
+    "foam",
+    "hair",
+    "insect",
+    "overfill",
+    "plasticparticle",
+    "residue",
+    "underfill",
+    "waterbubble",
+    "waterlayer"
+  ],
+  "splits": {
+    "train": {
+      "image_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/images/train",
+      "label_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/labels/train",
+      "images": 393,
+      "labels": 393,
+      "objects": 864,
+      "class_counts": {
+        "cup": 393,
+        "dustparticle": 50,
+        "eyelash": 30,
+        "foam": 49,
+        "hair": 39,
+        "insect": 52,
+        "overfill": 10,
+        "plasticparticle": 76,
+        "residue": 64,
+        "underfill": 16,
+        "waterbubble": 58,
+        "waterlayer": 27
+      },
+      "images_without_objects": 0,
+      "missing_labels": [],
+      "invalid_rows": [],
+      "unreadable_images": [],
+      "valid": true
+    },
+    "val": {
+      "image_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/images/val",
+      "label_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/labels/val",
+      "images": 69,
+      "labels": 69,
+      "objects": 155,
+      "class_counts": {
+        "cup": 69,
+        "dustparticle": 4,
+        "eyelash": 4,
+        "foam": 16,
+        "hair": 5,
+        "insect": 12,
+        "overfill": 9,
+        "plasticparticle": 8,
+        "residue": 16,
+        "underfill": 5,
+        "waterbubble": 2,
+        "waterlayer": 5
+      },
+      "images_without_objects": 0,
+      "missing_labels": [],
+      "invalid_rows": [],
+      "unreadable_images": [],
+      "valid": true
+    },
+    "test": {
+      "image_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/images/test",
+      "label_dir": "/Users/irfanahamed/Desktop/PROJECT 5/DairyFusion_AI/data/labels/test",
+      "images": 27,
+      "labels": 27,
+      "objects": 54,
+      "class_counts": {
+        "cup": 27,
+        "dustparticle": 4,
+        "eyelash": 2,
+        "foam": 2,
+        "hair": 5,
+        "insect": 3,
+        "overfill": 1,
+        "plasticparticle": 4,
+        "residue": 0,
+        "underfill": 0,
+        "waterbubble": 2,
+        "waterlayer": 4
+      },
+      "images_without_objects": 0,
+      "missing_labels": [],
+      "invalid_rows": [],
+      "unreadable_images": [],
+      "valid": true
+    }
+  },
+  "valid": true
+}

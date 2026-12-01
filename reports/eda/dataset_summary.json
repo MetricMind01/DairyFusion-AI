@@ -1,0 +1,67 @@
+{
+  "total_images": 489,
+  "total_objects": 1073,
+  "total_classes": 12,
+  "class_names": [
+    "cup",
+    "dustparticle",
+    "eyelash",
+    "foam",
+    "hair",
+    "insect",
+    "overfill",
+    "plasticparticle",
+    "residue",
+    "underfill",
+    "waterbubble",
+    "waterlayer"
+  ],
+  "splits": {
+    "train": {
+      "images": 393,
+      "labels": 393,
+      "objects": 864
+    },
+    "val": {
+      "images": 69,
+      "labels": 69,
+      "objects": 155
+    },
+    "test": {
+      "images": 27,
+      "labels": 27,
+      "objects": 54
+    }
+  },
+  "class_distribution": {
+    "cup": 489,
+    "dustparticle": 58,
+    "eyelash": 36,
+    "foam": 67,
+    "hair": 49,
+    "insect": 67,
+    "overfill": 20,
+    "plasticparticle": 88,
+    "residue": 80,
+    "underfill": 21,
+    "waterbubble": 62,
+    "waterlayer": 36
+  },
+  "defect_class_distribution": {
+    "dustparticle": 58,
+    "eyelash": 36,
+    "foam": 67,
+    "hair": 49,
+    "insect": 67,
+    "overfill": 20,
+    "plasticparticle": 88,
+    "residue": 80,
+    "underfill": 21,
+    "waterbubble": 62,
+    "waterlayer": 36
+  },
+  "classes_without_test_instances": [
+    "residue",
+    "underfill"
+  ]
+}
